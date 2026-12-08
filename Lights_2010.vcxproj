@@ -370,12 +370,12 @@
     <None Include="terrain.png" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Lights.cpp" />
+    <ClCompile Include="Main.cpp" />
   </ItemGroup>
   <ItemGroup>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="GlobalVariables.h" />
+    <ClInclude Include="Chunk.h" />
     <ClInclude Include="Perlin.h" />
     <CLInclude Include="resource.h" />
     <ClInclude Include="USE_DEGREES.h" />

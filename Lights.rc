@@ -31,7 +31,7 @@ LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
 
 // Icon with lowest ID value placed first to ensure application icon
 // remains consistent on all systems.
-IDI_MAIN_ICON           ICON                    "DXUT\Optional\\directx.ico"
+IDI_MAIN_ICON		   ICON					"DXUT\Optional\\directx.ico"
 
 #ifdef APSTUDIO_INVOKED
 /////////////////////////////////////////////////////////////////////////////
@@ -41,27 +41,27 @@ IDI_MAIN_ICON           ICON                    "DXUT\Optional\\directx.ico"
 
 1 TEXTINCLUDE 
 BEGIN
-    "resource.h\0"
+	"resource.h\0"
 END
 
 2 TEXTINCLUDE 
 BEGIN
-    "#define IDC_STATIC -1\r\n"
-    "#include <winresrc.h>\r\n"
-    "\r\n"
-    "\r\n"
-    "\0"
+	"#define IDC_STATIC -1\r\n"
+	"#include <winresrc.h>\r\n"
+	"\r\n"
+	"\r\n"
+	"\0"
 END
 
 3 TEXTINCLUDE 
 BEGIN
-    "\r\n"
-    "\0"
+	"\r\n"
+	"\0"
 END
 
-#endif    // APSTUDIO_INVOKED
+#endif	// APSTUDIO_INVOKED
 
-#endif    // English (U.S.) resources
+#endif	// English (U.S.) resources
 /////////////////////////////////////////////////////////////////////////////
 
 
@@ -74,5 +74,5 @@ END
 
 
 /////////////////////////////////////////////////////////////////////////////
-#endif    // not APSTUDIO_INVOKED
+#endif	// not APSTUDIO_INVOKED
 

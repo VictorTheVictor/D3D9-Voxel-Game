@@ -16,12 +16,9 @@
     <None Include="terrain.png" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Lights.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="GlobalVariables.h" />
     <ClInclude Include="USE_DEGREES.h" />
     <ClInclude Include="Perlin.h" />
+    <ClInclude Include="Chunk.h" />
   </ItemGroup>
   <ItemGroup>
     <CLInclude Include="resource.h">
@@ -32,5 +29,6 @@
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Main.cpp" />
   </ItemGroup>
 </Project>
